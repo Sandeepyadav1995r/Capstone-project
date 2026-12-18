@@ -1,0 +1,11 @@
+{
+  "model": "lr_default",
+  "threshold": 0.11,
+  "oof_cost_per_1000_inr": 5953.125,
+  "test_cost_per_1000_inr": 5625.0,
+  "cost_fn_inr": 120.0,
+  "cost_fp_inr": 15.0,
+  "sweep_min": 0.05,
+  "sweep_max": 0.95,
+  "sweep_step": 0.01
+}
