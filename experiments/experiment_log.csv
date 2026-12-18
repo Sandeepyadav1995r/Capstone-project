@@ -1,0 +1,4 @@
+timestamp_utc,task,model,train_rows,test_rows,test_mae,test_rmse,test_r2
+2026-12-18T21:11:52+00:00,eta,ridge,9600,2400,4.3875,5.81,0.8458
+2026-12-18T21:11:52+00:00,eta,random_forest,9600,2400,4.2137,5.6651,0.8534
+2026-12-18T21:11:52+00:00,eta,hist_gbr,9600,2400,3.9126,5.2851,0.8724
