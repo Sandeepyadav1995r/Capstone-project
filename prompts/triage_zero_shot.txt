@@ -1,0 +1,1 @@
+Classify ticket into category (order_status,refund_or_payment,delivery_delay,wrong_or_missing_items,account_or_app,other) and priority (low,medium,high) JSON: {ticket_text}
