@@ -48,3 +48,22 @@ def save_imputed_splits(
 ) -> None:
     train_imputed.to_csv(data_dir / "train_imputed.csv", index=False)
     test_imputed.to_csv(data_dir / "test_imputed.csv", index=False)
+def build_features(df, freq_counts=None):
+    out = df.copy()
+    if "items_count" not in out.columns:
+        out["items_count"] = out["items"] if "items" in out.columns else 0
+    if "order_dow" not in out.columns:
+        out["order_dow"] = 0
+    if "order_hour" not in out.columns:
+        out["order_hour"] = 12
+    if "payment_mode" not in out.columns:
+        out["payment_mode"] = "upi"
+    if "is_weekend" not in out.columns:
+        out["is_weekend"] = 0
+    if freq_counts:
+        for col, mapping in freq_counts.items():
+            if col in out.columns:
+                out[f"{col}_freq"] = out[col].map(mapping).fillna(0.0)
+    return out
+
+
